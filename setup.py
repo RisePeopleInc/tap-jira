@@ -11,7 +11,7 @@ setup(name="tap-jira",
       install_requires=[
           "singer-python==6.0.1",
           "requests==2.31.0",
-          "dateparser"
+          "dateparser<=1.2.0"
       ],
       extras_require={
           'dev': [
